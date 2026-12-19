@@ -1,0 +1,12 @@
+{
+  "name": "sloppack-example-js",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./"
+  },
+  "dependencies": {
+    "vite": "8.4.4"
+  }
+}
