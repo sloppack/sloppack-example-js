@@ -1,4 +1,4 @@
-# After Rain
+# Demo · After Rain
 
 Ripples on a dark pond. A small interactive js example in the [sloppack](https://sloppack.github.io/) art series.
 

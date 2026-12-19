@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="web-application">
+  <id>io.github.sloppack.DemoJavaScript</id>
+  <name>Demo · After Rain</name>
+  <metadata_license>CC0-1.0</metadata_license>
+  <developer id="io.github.sloppack"><name>sloppack</name></developer>
+  <summary>JavaScript · Ripples on a dark pond</summary>
+  <summary xml:lang="de">JavaScript · Wellen auf einem dunklen Teich</summary>
+  <summary xml:lang="es">JavaScript · Ondas en un estanque oscuro</summary>
+  <summary xml:lang="fr">JavaScript · Des ondulations sur un étang sombre</summary>
+  <description>
+    <p>Explore this JavaScript demo in your browser. Adjust the slider to change the composition, then save your own SVG print.</p>
+    <p xml:lang="de">Öffne diese Demo mit JavaScript im Browser. Verändere die Komposition mit dem Schieberegler und speichere dein Bild als SVG.</p>
+    <p xml:lang="es">Abre esta demo de JavaScript en tu navegador. Modifica la composición con el control deslizante y guarda tu obra en SVG.</p>
+    <p xml:lang="fr">Ouvrez cette démo JavaScript dans votre navigateur. Modifiez la composition avec le curseur et enregistrez votre création au format SVG.</p>
+  </description>
+  <launchable type="url">https://sloppack.github.io/sloppack-example-js/</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>After Rain · JavaScript</caption>
+      <image type="source">https://raw.githubusercontent.com/sloppack/sloppack-example-js/06b655c899f79d0dee10bcb1c90b9243db7da7fe/preview.png</image>
+    </screenshot>
+  </screenshots>
+</component>
