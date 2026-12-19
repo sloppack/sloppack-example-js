@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=After Rain
+Comment=Interactive JavaScript art demo from sloppack
+Exec=io.github.sloppack.DemoJavaScript
+Icon=io.github.sloppack.DemoJavaScript
+Categories=Graphics;
+Terminal=false
