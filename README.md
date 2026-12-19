@@ -1,5 +1,7 @@
 # Demo · After Rain
 
+[![Download on sloppack](https://sloppack.github.io/badge.svg)](https://sloppack.github.io/apps/sloppack/sloppack-example-js/)
+
 Ripples on a dark pond. A small interactive js example in the [sloppack](https://sloppack.github.io/) art series.
 
 [Open the artwork](https://sloppack.github.io/sloppack-example-js/) · Move **Rainfall** and save a standalone SVG print.
