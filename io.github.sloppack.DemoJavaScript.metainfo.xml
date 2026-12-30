@@ -20,6 +20,8 @@
   </description>
   <launchable type="desktop-id">io.github.sloppack.DemoJavaScript.desktop</launchable>
   <url type="homepage">https://sloppack.github.io/sloppack-example-js/</url>
+  <url type="help">https://github.com/sloppack/sloppack-example-js/blob/main/README.md</url>
+  <url type="bugtracker">https://github.com/sloppack/sloppack-example-js/issues</url>
   <categories>
     <category>Graphics</category>
   </categories>
