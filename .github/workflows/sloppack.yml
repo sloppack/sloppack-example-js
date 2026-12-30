@@ -1,0 +1,18 @@
+# Checks after each deployment and once a week that sloppack can list and install the app.
+name: Sloppack
+on:
+  workflow_run:
+    workflows: [Build and exhibit]
+    types: [completed]
+  schedule:
+    - cron: '23 6 * * 1'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'pull_request')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sloppack/sloppack.github.io/check@main
